@@ -1,0 +1,61 @@
+site_name: Scientific Image Forgery — Notes
+site_description: Plain-language notes on scientific image forgery and how it is detected. Built up one concept at a time.
+site_author: Niv
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+
+nav:
+  - Home: index.md
+  - Background:
+    - background/index.md
+    - The Research World:
+      - What is Research?: background/research-world/what-is-research.md
+      - Who Does Research and Where?: background/research-world/who-does-research.md
+      - How Research Gets Shared: background/research-world/how-research-is-shared.md
+      - When Papers Go Wrong: background/research-world/when-papers-go-wrong.md
+      - Why Forgery Happens: background/research-world/why-forgery-happens.md
+      - Case Studies: background/research-world/case-studies.md
+    - Scientific Images:
+      - What is a Scientific Figure?: background/scientific-images/what-is-a-figure.md
+      - What is a Panel?: background/scientific-images/what-is-a-panel.md
+      - Types of Scientific Images: background/scientific-images/types-of-scientific-images.md
+      - Visual Reference: background/scientific-images/visual-reference.md
+  - What is Scientific Image Forgery?: what-is-forgery.md
