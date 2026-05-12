@@ -2,9 +2,9 @@
 
 ## The simple idea
 
-A **panel** is one of the labelled sub-images inside a scientific figure.
+A **panel** is one labelled sub-image inside a scientific figure.
 
-When a paper says *"Figure 2A shows..."*, it is referring to **panel A of figure 2** — one specific sub-image inside that figure.
+When a paper says “Figure 2A shows...”, it is referring to **panel A of Figure 2** — one specific sub-image inside the larger figure.
 
 ```text
 Figure 2
@@ -21,107 +21,110 @@ Figure 2
 └──────────────────────────────────────┘
 
 Figure = the whole composition
-Panels = A, B, C, D, E (the labelled sub-images)
+Panels = A, B, C, D, E
 ```
 
-Each panel is normally one self-contained piece of evidence — one microscopy image, one Western blot, one chart, one diagram.
-
----
+Each panel is normally one self-contained piece of evidence — one microscopy image, one Western blot, one chart, one diagram, or one visual result.
 
 ## Why panels are labelled
 
-Panels are labelled with letters (A, B, C, ...) so the paper can refer to them precisely.
+Panels are labelled with letters such as A, B, C, and D so the paper can refer to them precisely.
+
+Example:
 
 ```text
-"As shown in Figure 2A, untreated cells appear normal,
- while Figure 2C shows damage after 48 hours of treatment."
+As shown in Figure 2A, untreated cells appear normal,
+while Figure 2C shows damage after 48 hours of treatment.
 ```
 
-Without the labels, the paper would have to describe the position of each sub-image in the figure, which is awkward and error-prone.
-
-In some papers, panels are labelled with both letters and a short text label, for example *"A — Control"* and *"B — Treated"*. The combination tells the reader both the panel identity and what it represents.
-
----
+Without panel labels, the paper would have to describe each sub-image by position, which would be confusing.
 
 ## Panel size and shape
 
-Panels can vary in size and aspect ratio within the same figure. A figure might combine:
+Panels can vary in size and shape within the same figure.
+
+A figure might combine:
+
+- a wide microscopy image
+- a tall Western blot
+- a small graph
+- a square histology image
+- a schematic diagram
+
+This matters for detection. A detector cannot assume that all panels have the same size, shape, or visual style.
+
+## What can be inside a panel?
+
+Common panel contents include:
+
+- microscopy images
+- Western blots
+- gel images
+- histology images
+- medical images
+- charts and graphs
+- schematic diagrams
+- prediction masks or AI outputs
+
+The next page explains these image types in more detail.
+
+## Why panels are important for forgery detection
+
+Many image problems happen at the panel level.
+
+Examples:
+
+- one panel is reused as another panel
+- one panel is cropped from another panel
+- one panel is rotated or contrast-adjusted from another
+- a region inside a panel is copied and pasted elsewhere
+- a panel is assembled from parts of different images
+
+A detection tool often works in this order:
 
 ```text
-- a wide microscopy image (panel A)
-- a tall Western blot (panel B)
-- a small graph (panel C)
-- a square histology image (panel D)
+1. Take figures from a paper.
+2. Split each figure into panels.
+3. Compare panels against each other.
+4. Compare panels against panels from other papers.
+5. Flag suspicious matches for review.
 ```
 
-This matters for forgery detection. A detector cannot assume all panels are the same size or shape. It needs to handle the variety.
+The first two steps are sometimes done by **panel detection** software, which finds panel boundaries inside a figure.
 
----
+## Inter-panel reuse vs intra-panel copy-move
 
-## What's inside a panel?
+Two important terms will appear later in these notes.
 
-The content of a panel depends on the kind of evidence it shows. Common kinds in biomedical papers:
+**Inter-panel reuse** means one panel is reused in another panel.
 
 ```text
-- Microscopy images   (cells, tissues, structures)
-- Western blots       (protein bands)
-- Gels                (DNA fragments separated by size)
-- Histology images    (stained tissue sections)
-- Charts and graphs   (numerical results)
-- Schematic diagrams  (illustrations of a model or workflow)
+Panel A  ───── reused or transformed ─────>  Panel D
 ```
 
-The next page covers each of these in more detail, with notes on what they look like.
-
----
-
-## Why panels are the unit of forgery detection
-
-When forgery happens, it usually happens at the panel level:
+**Intra-panel copy-move** means a region is copied and pasted inside the same panel.
 
 ```text
-- one panel is reused in another panel
-- a region inside one panel is duplicated
-- a panel is cropped from another panel
-- a panel is rotated or contrast-adjusted from another
+One region inside Panel A  ───── copied ─────> another region inside Panel A
 ```
 
-So when these notes talk about *inter-panel reuse* or *intra-panel copy-move*, the unit of analysis is the panel — not the whole figure, not the individual pixel.
-
-A detection tool typically works in this order:
-
-```text
-1. Take a paper's figures
-2. Split each figure into its panels
-3. Compare panels against each other (and against panels in other papers)
-4. Flag any pair that looks suspicious
-```
-
-The first two steps are sometimes automated using **panel detection** — software that finds panel boundaries inside a figure. But for these notes, you can assume panels have already been extracted, and we are working with them directly.
-
----
+Both are important, but they are detected in different ways.
 
 ## Common confusions
 
-A few clarifications worth noting:
+**Panel is not the same as figure.** A figure is the whole composition. A panel is one labelled part inside it.
 
-**Panel ≠ figure.** A panel is a sub-image inside a figure. A paper has many figures, and each figure usually has multiple panels.
+**Panel is not a single cell or band.** The cells, bands, or features inside a panel are the content of the panel.
 
-**Panel ≠ a single cell or band.** A panel is the labelled sub-image. The cells, bands, or other features inside the panel are not panels themselves — they are the *content* of a panel.
-
-**Panel labels can be inconsistent.** Different papers and journals use slightly different conventions: some use *Panel A*, others use *(A)*, others use no parentheses. They all mean the same thing.
-
----
+**Panel labels vary.** Some papers use “A”, some use “(A)”, and some use a letter plus text like “A — Control”.
 
 ## What to remember
 
-```text
-- A panel is one labelled sub-image inside a figure
-- Panels are labelled A, B, C, ... for precise reference
-- A figure usually has 2–10 panels, sometimes more
-- Each panel is one self-contained piece of evidence
-- Most image forgery happens at the panel level
-- Panels are the unit of analysis for detection tools
-```
+- A panel is one labelled sub-image inside a figure.
+- Figures usually contain multiple panels.
+- Each panel is usually one piece of scientific evidence.
+- Many image problems happen at the panel level.
+- Inter-panel reuse compares different panels.
+- Intra-panel copy-move checks copied regions inside one panel.
 
-The next page covers the **types of scientific images** that appear inside panels — microscopy, Western blots, gels, and the rest.
+The next page covers the **types of scientific images** that appear inside panels.

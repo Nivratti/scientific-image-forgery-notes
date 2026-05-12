@@ -1,6 +1,8 @@
 site_name: Scientific Image Forgery — Notes
 site_description: Plain-language notes on scientific image forgery and how it is detected. Built up one concept at a time.
-site_author: Niv
+site_author: Nivratti Boyane
+
+repo_name: scientific-image-forgery-notes
 
 theme:
   name: material
@@ -48,8 +50,11 @@ nav:
     - background/index.md
     - The Research World:
       - What is Research?: background/research-world/what-is-research.md
+      - Research Questions and Methods: background/research-world/research-questions-methods.md
+      - Data, Evidence, and Results: background/research-world/data-evidence-results.md
       - Who Does Research and Where?: background/research-world/who-does-research.md
       - How Research Gets Shared: background/research-world/how-research-is-shared.md
+      - Research Integrity and Trust: background/research-world/research-integrity-and-trust.md
       - When Papers Go Wrong: background/research-world/when-papers-go-wrong.md
       - Why Forgery Happens: background/research-world/why-forgery-happens.md
       - Case Studies: background/research-world/case-studies.md
@@ -59,3 +64,4 @@ nav:
       - Types of Scientific Images: background/scientific-images/types-of-scientific-images.md
       - Visual Reference: background/scientific-images/visual-reference.md
   - What is Scientific Image Forgery?: what-is-forgery.md
+  - Types of Scientific Image Forgery: types-of-forgery.md

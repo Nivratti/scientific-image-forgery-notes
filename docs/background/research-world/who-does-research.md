@@ -6,94 +6,77 @@ Most scientific research is done by **researchers working in groups, inside univ
 
 A single research paper usually has multiple authors because research is rarely a one-person activity.
 
----
-
 ## The people
 
-In a typical biomedical research group, you'll find a mix of roles:
+In a typical biomedical research group, you may find a mix of roles:
 
-```text
-- PhD students      → learning to do research, doing most of the experiments
-- Postdocs          → finished PhD, working as professional researchers
-- Technicians       → run experiments, maintain equipment, prepare samples
-- Senior researcher → leads the group, sets direction, gets funding
-                      (usually called "principal investigator" or "PI")
-```
+- **PhD students** — learning to do research and often doing many day-to-day experiments
+- **Postdocs** — researchers who already finished a PhD and continue professional research
+- **Technicians** — people who run experiments, maintain equipment, and prepare samples
+- **Senior researchers** — people who lead the group, set direction, and get funding
+- **Principal investigator (PI)** — the main senior researcher responsible for the lab
 
-A paper from a research group will normally list several of these people as authors — the students or postdocs who did the work, the technicians who helped, and the senior researcher who led the group.
-
----
+A paper from a research group will normally list several of these people as authors.
 
 ## Where they work
 
-Research happens in several kinds of places:
+Research happens in several kinds of places.
 
 **Universities**
 
-The largest source of academic research. Faculty (professors) lead research groups. Students and postdocs do most of the day-to-day work.
+Universities are a major source of academic research. Professors lead research groups, and students and postdocs often do much of the day-to-day work.
 
 **Hospitals and medical centres**
 
-Clinical research — research involving patients, treatments, and diseases. Often connected to universities.
+Hospitals do clinical research involving patients, treatments, diseases, and medical outcomes. Many hospitals are connected to universities.
 
 **Research institutes**
 
-Independent organisations focused on research, often without teaching. Examples: Max Planck, Howard Hughes Medical Institute, the Indian Institutes (IIT, IISc).
+Research institutes are organisations focused mainly on research, often without regular teaching. Examples include Max Planck institutes, Howard Hughes Medical Institute labs, IISc, IITs, and other national or independent research centres.
 
 **Industry**
 
-Pharmaceutical companies, biotech firms, technology companies. They do research too, but often publish less than academic groups because findings can be commercially sensitive.
+Pharmaceutical companies, biotech firms, and technology companies also do research. They may publish less than universities because some findings are commercially sensitive.
 
 **Government labs**
 
-National research labs funded by governments. Examples: NIH (United States), CSIR labs (India), Max Planck (Germany).
+Government-funded labs and agencies support research in health, defence, agriculture, energy, space, and many other areas. Examples include NIH in the United States and CSIR labs in India.
 
----
-
-## What is a "lab"?
+## What is a lab?
 
 In biomedical research, the word **lab** has two meanings:
 
-1. The physical room with equipment, microscopes, and benches
+1. The physical room with equipment, microscopes, benches, and instruments
 2. The team of people who work together under one senior researcher
 
-When someone says "the Smith lab published a paper", they mean the second one — the team, not the room.
+When someone says “the Smith lab published a paper,” they usually mean the team, not only the room.
 
 ```text
-A lab (the team)
-├── 1 principal investigator (PI)  — Dr. Smith
+A lab as a team
+├── 1 principal investigator (PI)
 ├── 4 PhD students
 ├── 2 postdocs
 └── 1 technician
 ```
 
-A typical biomedical paper comes from one such lab, sometimes from two or three labs working together.
+## How research is paid for
 
----
+Research is expensive. Equipment, reagents, salaries, computers, animal facilities, and publication costs can all require funding.
 
-## How do they pay for it?
+Most academic research is paid for by **grants** — money awarded by funding agencies, governments, charities, or foundations to specific labs for specific projects.
 
-Research is expensive. Equipment, reagents, salaries, computers, animal facilities — it all costs money.
+Industry research is usually paid for by the company itself.
 
-Most academic research is paid for by **grants** — money awarded by funding agencies (governments, charities, foundations) to specific labs for specific projects. Researchers spend a lot of time writing grant applications.
-
-Industry research is paid for by the company itself.
-
-This matters for forgery because **funding is competitive**. Researchers who don't publish enough don't get the next grant. That pressure plays a role later when we talk about why forgery happens.
-
----
+This matters for image forgery because funding is competitive. Researchers who do not publish enough may struggle to get the next grant. That pressure can become part of the larger problem.
 
 ## Why this matters for image forgery
 
 A few things to carry forward:
 
-```text
-- Papers usually have multiple authors, not one
-- Senior researchers (PIs) lead but rarely do the experiments themselves
-- This means image manipulation could come from anyone in the chain
-- Money depends on publishing, which creates pressure
-```
+- Papers usually have multiple authors, not one.
+- Senior researchers lead the lab but may not personally assemble every figure.
+- Image mistakes or manipulation can happen at different stages of the workflow.
+- Funding and career pressure can increase stress around publishing.
+- When a suspicious image is found, deciding who knew what can be difficult.
 
-When forgery is found in a paper, figuring out *who* did it is often hard. The senior author may not have known. The student may have done it without telling anyone. Or it could be deliberate at the top. The system isn't designed to make this easy to untangle.
-
-The next page covers **how research gets from the lab into the world** — the journal and publication system.
+The next page covers **how research gets from the lab into the world** through papers, journals, and peer review.

@@ -1,11 +1,34 @@
 # Background
 
-Before getting into image forgery itself, this section sets up the world it lives in.
+This section explains the basic world behind scientific image forgery.
 
-It's split into two parts:
+Before learning detection methods, it helps to understand:
 
-**[The Research World](research-world/what-is-research.md)** — the human and institutional side. Who does research, how it gets shared, why forgery happens, and what real cases look like.
+- what research is
+- who does research
+- how research becomes a paper
+- why papers are trusted
+- what research integrity means
+- how papers can go wrong
+- what figures and panels are
+- why scientific images are treated as evidence
 
-**[Scientific Images](scientific-images/what-is-a-figure.md)** — the technical vocabulary. What a figure is, what a panel is, the kinds of images that show up in biomedical papers.
+Read this section first if words like **research paper**, **figure**, **panel**, **peer review**, **retraction**, or **research integrity** are new to you.
 
-If you already know one side well, you can skip ahead and use it as reference. The pages are short and self-contained.
+## Main flow
+
+```text
+Research
+  ↓
+Research paper
+  ↓
+Scientific figure
+  ↓
+Panel
+  ↓
+Image evidence
+  ↓
+Possible image problem or forgery
+```
+
+The goal of this background section is not to explain every detail of science. The goal is to give enough context so that scientific image forgery becomes easy to understand.

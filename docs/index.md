@@ -2,27 +2,35 @@
 
 Plain-language notes on **scientific image forgery** and how it is detected.
 
-These notes are built up one concept at a time. Each page answers one small question. No assumed background. Method names and math arrive only after the ideas they implement are explained.
+These notes are written for beginners, students, researchers, and engineers who want to understand scientific image forgery detection from the ground up.
+
+The goal is simple: explain one idea at a time, in simple language, before moving into detection methods.
 
 ## How the notes are organised
 
-The notes grow in layers. Each layer is complete on its own — you can stop after any layer and still have a clear understanding at that level.
+The notes grow in layers. Each layer is useful on its own — you can stop after any layer and still have a clear understanding at that level.
 
 | Layer | What it covers | Status |
 |---|---|---|
-| **Background** | The world forgery lives inside (research, papers, image types) | ✅ |
-| **1A. The big picture** | What forgery is, why it happens, kinds of forgery | in progress |
-| 1B. Inter-panel reuse | One specific kind of forgery, in depth | not started |
-| 2. How detection works | The ideas behind any detector | not started |
-| 3. Method families | Old vs new approaches, and why they exist | not started |
-| 4. Specific methods | How individual methods work inside | not started |
+| **Background** | The world forgery lives inside: research, papers, image types, figures, and panels | ✅ |
+| **1A. The big picture** | What scientific image forgery is and why it matters | in progress |
+| **1B. Types of forgery** | The main kinds of scientific image manipulation and reuse | started |
+| **2. How detection works** | The ideas behind any detector | not started |
+| **3. Method families** | Classical matching, deep learning, retrieval, segmentation, and review workflows | not started |
+| **4. Specific methods** | How individual methods work inside | not started |
 
 ## Where to start
 
-If you're new to the topic, read **[Background](background/index.md)** first — it sets up the vocabulary and context that everything else builds on.
+If you are new to the topic, start with **[Background](background/index.md)**. It explains the research world, research integrity, scientific figures, and panels.
 
 If you already know the basics, skip ahead to **[What is Scientific Image Forgery?](what-is-forgery.md)**.
 
+## Important idea
+
+Scientific image forgery detection should not be treated as an automatic accusation system.
+
+A detection method can flag a **suspicious image issue**, but human review is usually needed to decide whether the issue is an honest mistake, careless reporting, or deliberate misconduct.
+
 ## Status
 
-These notes are being written page by page. Only finished pages appear in the navigation; everything else is still being drafted.
+These notes are being written page by page. Finished or useful draft pages appear in the navigation; deeper detection-method sections will be added later.

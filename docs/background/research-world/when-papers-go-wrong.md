@@ -1,117 +1,107 @@
 # When Papers Go Wrong
 
-A paper, once published, is part of the scientific record. When something is found to be wrong with it later, there is a system for handling that. This page covers the main ways a problem gets recorded.
+A published paper becomes part of the scientific record. If a serious problem is found later, journals have ways to warn readers or correct the record.
 
 ## Retraction
 
 A **retraction** is the strongest action. It means the journal officially withdraws the paper from the scientific record.
 
-A retracted paper is still visible online, but it is marked clearly as retracted, usually with a note explaining why.
+A retracted paper is usually still visible online, but it is clearly marked as retracted, with a notice explaining why.
 
 ```text
-ORIGINAL PAPER  →  problems found  →  RETRACTED
-                                       (still online, marked withdrawn)
+Original paper → problems found → retracted
 ```
 
-Retractions happen for many reasons:
+Retractions can happen for many reasons:
 
-```text
 - image manipulation or fabrication
 - data fabrication
 - plagiarism
-- errors so serious the conclusions don't hold
+- serious errors that make the conclusions unreliable
 - ethical violations
 - duplicate publication
-```
+- authorship or peer-review problems
 
-A retraction is a serious mark on a researcher's record. Many retractions damage careers. Some lead to investigations by the researcher's institution or government bodies.
+A retraction does not always mean fraud. Some papers are retracted because of honest errors, failed reproducibility, ethical problems, or unreliable data.
 
----
+## Correction or erratum
 
-## Correction (or erratum)
+A **correction** is lighter than a retraction.
 
-A **correction** is lighter than a retraction. It means the paper had a problem, but the problem was small enough that fixing it doesn't change the main conclusions.
+It means the paper had a problem, but the problem is small enough that fixing it does not destroy the main conclusions.
 
-```text
+Examples:
+
 - a typo in a figure label
-- a wrong number that doesn't change the result
-- a missing acknowledgment
+- a wrong number that does not change the result
+- a missing acknowledgement
 - an author name spelled incorrectly
-```
+- a small image error that does not affect the main conclusion
 
-A correction (also called an **erratum**) is published alongside the original paper. The original stays in the record; the correction sits next to it.
-
----
+A correction may also be called an **erratum**.
 
 ## Expression of concern
 
-An **expression of concern** sits between a correction and a retraction. It is the journal saying: *we have concerns about this paper, but we have not yet decided what to do.*
+An **expression of concern** is a warning from the journal.
+
+It means the journal has concerns about the paper, but the case is not yet fully resolved.
 
 It often appears when:
 
-```text
 - an investigation is in progress
 - something looks suspicious but is not yet proven
 - the journal wants to warn readers while waiting for more information
-```
 
-An expression of concern can later be removed (if the paper is cleared) or upgraded to a retraction (if problems are confirmed).
-
----
+An expression of concern can later be removed, replaced by a correction, or followed by a retraction.
 
 ## How problems get found
 
-Problems in published papers are found by several different routes:
+Problems in published papers are found in several ways.
 
-**Other researchers trying to reproduce the work.** When a finding is real, others should be able to reproduce it. When they can't, suspicion grows.
+**Other researchers trying to reproduce the work**
 
-**Readers spotting issues in the published figures.** Image manipulation is sometimes visible if you look closely — duplicated regions, copy-pasted bands, suspicious smoothness around edges.
+If a result is real, others should often be able to reproduce it. When they cannot, suspicion may grow.
 
-**Whistleblowers from inside the lab.** Sometimes a student, postdoc, or technician reports problems they witnessed.
+**Readers spotting issues in figures**
 
-**Automated detection tools.** Increasingly, software is used to scan published images for signs of manipulation. This is what these notes are about.
+Some image problems are visible by careful inspection, such as duplicated regions, copy-pasted bands, or suspicious smooth areas.
 
-**Forensic experts and image sleuths.** A small number of people — most famously **Elisabeth Bik** — have made a career of carefully examining published images and reporting the problems they find.
+**Whistleblowers from inside the lab**
 
----
+Sometimes a student, postdoc, technician, or collaborator reports problems they witnessed.
+
+**Automated detection tools**
+
+Software can scan images for signs of reuse, duplication, copy-move, splicing, or fabrication.
+
+**Forensic experts and image sleuths**
+
+Some experts carefully examine published images and report suspicious findings to journals or public forums.
 
 ## Public places where problems get discussed
 
-Two websites have become central to how the research integrity community shares concerns about papers.
-
 ### PubPeer
 
-[PubPeer](https://pubpeer.com) is a website where anyone can post comments about a published paper. Comments are usually anonymous. Authors are notified and can respond.
+[PubPeer](https://pubpeer.com) is a website where people can comment on published papers. Many image concerns are discussed there, often with annotated images showing the suspected problem.
 
-PubPeer has become the main public forum for raising concerns about specific papers. When image manipulation is suspected, it often gets posted there first, with annotated images showing the problem.
-
-A paper with many serious PubPeer comments often eventually leads to a retraction or expression of concern.
+Authors can respond to comments, and journals sometimes investigate papers after concerns appear there.
 
 ### Retraction Watch
 
-[Retraction Watch](https://retractionwatch.com) is a news site and database tracking retractions across all of science. It publishes news stories about specific cases and maintains a searchable database of retracted papers.
+[Retraction Watch](https://retractionwatch.com) is a news site and database that tracks retractions across science.
 
-Retraction Watch is also known for tracking serial offenders — researchers who have had many papers retracted.
-
----
-
-## How the numbers look
-
-Some context on the scale of the problem:
-
-```text
-- Tens of millions of scientific papers exist
-- Several thousand papers are retracted each year
-- Retraction rates have been rising over time
-- A small number of researchers account for a large fraction of retractions
-```
-
-Most research is honest. But the system is large enough that even a small percentage of problems means thousands of papers a year, and a great deal of work for the people trying to clean up the record.
-
----
+It reports on major cases and helps make retraction information easier to find.
 
 ## Why this matters for these notes
 
-When you build a tool to detect image forgery, the goal is not to publicly accuse anyone. The goal is to **flag suspicious cases for careful human review**. The journal, the institution, or sometimes a public forum like PubPeer is where that review actually happens.
+When you build or use a tool to detect scientific image forgery, the goal is not to publicly accuse anyone.
 
-The next page looks at **why** people commit forgery in the first place — the human reasons, and the modern industrial-scale problem of paper mills.
+The safer and more responsible goal is:
+
+```text
+Flag suspicious cases → human review → journal or institutional decision
+```
+
+Detection helps people find possible problems faster. It does not replace careful investigation.
+
+The next page looks at **why forgery and suspicious image problems happen**.

@@ -1,123 +1,124 @@
 # Why Forgery Happens
 
-Most researchers are honest. But every year, thousands of papers are retracted, and image manipulation is one of the most common reasons. This page is about why.
+Most researchers are honest. But image problems still appear in scientific papers.
 
-## The honest range of reasons
+Some problems are honest mistakes. Some come from carelessness. Some are deliberate misconduct. Some are produced at industrial scale by paper mills.
 
-Forgery is not one thing. The reasons fall on a wide spectrum, from accidental to deliberate:
+## The spectrum
+
+Suspicious image problems are not all the same.
 
 ```text
-Honest mistake  ←─────────────────→  Deliberate fabrication
-
-(no intent)                          (full intent to mislead)
+Honest mistake → carelessness → intentional manipulation → industrial paper mills
 ```
 
-Detection tools find the *result* — a suspicious image. They cannot tell where on this spectrum the case lies. That judgement requires investigation.
+A detection tool usually finds the result — a suspicious image. It cannot reliably know the intention behind it.
 
----
+That judgment requires human review.
 
 ## Honest mistakes
 
-A surprising fraction of suspicious-looking images are honest mistakes. Lab work generates a huge volume of image files, and it is easy to make small errors:
+A surprising number of suspicious-looking image problems can start as honest mistakes.
 
-```text
+Lab work generates many files, and figure assembly can be messy.
+
+Examples:
+
 - the wrong file dragged into a figure
 - a placeholder image left in by accident
 - old experiment files reused instead of new ones
-- mislabelled folders on a shared drive
-- copy-paste while assembling a figure
-```
+- folders mislabelled on a shared drive
+- accidental copy-paste while assembling a figure
+- confusion between similar file names
 
-A scientist working with thousands of microscopy files, under deadline pressure, with multiple ongoing experiments, can easily make these mistakes. Many cases that look like fraud at first glance turn out to be genuine errors.
+A scientist working with thousands of images under deadline pressure can make these mistakes.
 
-This is why public accusations should be careful. A flagged image might be fraud — or it might be a tired graduate student making a file-management mistake at 11pm.
-
----
+This is why public accusations should be careful. A flagged image might be fraud, but it might also be a file-management mistake.
 
 ## Career pressure
 
-Researchers face strong professional pressure to publish. Their careers depend on it.
+Researchers face strong professional pressure to publish.
 
-```text
-- PhD students need papers to graduate
-- Postdocs need papers to get the next job
-- Faculty need papers to get tenure and promotion
-- Everyone needs papers to win the next grant
-```
+Examples:
 
-The phrase often used to describe this is **"publish or perish"**. If you don't publish enough, your career stalls. If your papers don't appear in good enough journals, you may not get the position you want.
+- PhD students need papers to graduate.
+- Postdocs need papers to get the next job.
+- Faculty need papers for promotion and tenure.
+- Labs need papers to win future grants.
+- Universities and departments are judged partly by publication output.
 
-This pressure does not cause forgery directly. Most researchers cope with it honestly. But for some, the temptation to make a result look stronger, hide a failed experiment, or reuse an image to save time becomes too great.
+The phrase often used for this is **publish or perish**.
 
----
+This pressure does not excuse forgery. Most researchers handle pressure honestly. But pressure can make some people more likely to cut corners or hide weak results.
 
-## The temptation to "tidy up" data
+## The temptation to “tidy up” data
 
-A common path to forgery starts small. A researcher has a real result, but the image is messy. Maybe the experiment didn't quite work the way they expected. The temptation is to make it look better:
+A common path to image manipulation starts small.
 
-```text
-- enhance the contrast a little
-- crop out a region that doesn't look right
-- duplicate a clearer part to make it more visible
-- delete an artefact
-- replace a faint band with a clearer one from another experiment
-```
+A researcher may have a real result, but the image looks messy. The temptation is to make it look cleaner:
 
-Each step feels small. Each step crosses a line. By the time the final figure is assembled, the image may have lost its connection to the actual experiment.
+- increasing contrast to make a weak signal look stronger
+- cropping out a region that looks inconvenient
+- deleting an artefact
+- duplicating a clearer band
+- replacing a weak result with a stronger-looking one
+- combining parts from different experiments without explaining it
 
-Some researchers genuinely do not realise this is wrong. Standards for what counts as acceptable image processing have tightened over time. Practices that were common decades ago — combining bands from different blots, generously cropping figures — are now considered manipulation.
+Each step may feel small, but the final figure may no longer honestly represent the experiment.
 
----
+The main question is not whether an image was edited. The main question is whether the edit changes the scientific message in a misleading way.
 
 ## Outright fabrication
 
-At the most serious end of the spectrum are people who **invent results that never happened**. They generate fake data, fake images, and write papers around them.
+At the most serious end, some people invent results that never happened.
 
-This is rare but well-documented. Reasons include:
+They may fabricate:
 
-```text
-- securing funding for ongoing research
-- protecting a high-profile finding that turned out to be wrong
-- maintaining a reputation built on earlier (real) work
-- straightforward greed or ambition
-```
+- fake data
+- fake images
+- fake blots or gels
+- fake microscopy panels
+- fake graphs
+- fake experiments
 
-Fabricated images often follow detectable patterns. Bands look too clean. Microscopy images appear too perfect. Repeated structures show up where they shouldn't. This is part of why detection tools are useful.
-
----
+This is rare compared with normal honest research, but it can cause serious harm when it happens.
 
 ## Paper mills
 
-A more recent and industrial-scale problem is **paper mills** — organisations that produce fake research papers and sell authorship slots to people who want publications without doing the work.
+A **paper mill** is an organisation or network that produces fake or low-integrity research papers, often selling authorship slots to people who want publications.
 
-How a paper mill operates:
-
-```text
-1. The mill writes a paper around fake data and fake images
-2. They sell author positions to anyone willing to pay
-3. The "authors" submit it to a journal as if they did the research
-4. If accepted, the buyers get a publication for their CV
-```
-
-Paper mills have produced thousands of papers, especially in biomedical fields. They often reuse the same fake images across many papers, which is one way they get caught — automated detection notices the same blot or microscopy image appearing in unrelated papers from unrelated authors.
-
-The image forgery detection problem at scale is partly a paper mill problem. Detecting reused images across the published literature is one of the main weapons against this kind of industrial fraud.
-
----
-
-## What this all adds up to
-
-Forgery happens for a mix of reasons:
+A simple paper mill workflow may look like this:
 
 ```text
-- mistakes under pressure
-- small temptations that compound
-- career pressure overcoming professional standards
-- protecting earlier (real or fake) work
-- deliberate fraud
-- industrialised paper mills
+1. Create a manuscript template.
+2. Add fake or recycled data and images.
+3. Sell author positions.
+4. Submit the paper to a journal.
+5. Repeat the same pattern across many papers.
 ```
 
-A detection tool doesn't need to figure out which of these applies. It needs to flag suspicious images for human review. The humans then investigate, with context the tool doesn't have.
+Paper mills often reuse the same images across unrelated papers. This makes image reuse detection very important.
 
-The next page looks at **real cases** — actual examples where image manipulation was found and what happened next.
+At large scale, scientific image forgery detection is partly a paper mill detection problem.
+
+## What this means for detection
+
+A detection system does not need to know the reason behind every suspicious image.
+
+Its job is to help find possible problems:
+
+```text
+Image collection → automatic detection → suspicious cases → human review
+```
+
+Humans then investigate with context the tool does not have, such as raw data, lab records, author explanations, and journal policies.
+
+## What to remember
+
+- Suspicious image problems can be accidental or deliberate.
+- Detection tools cannot judge intention by themselves.
+- Career pressure can contribute to bad behavior but does not excuse it.
+- Paper mills create image problems at large scale.
+- Careful language matters: flag suspicious issues first, investigate before accusing.
+
+The next page looks at **real cases** where research problems were found.
