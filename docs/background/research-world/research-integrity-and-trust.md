@@ -79,12 +79,12 @@ Examples:
 - reusing the same image as if it came from different experiments
 - reporting false results
 
-| Point | Honest mistake | Misconduct |
-|---|---|---|
-| Meaning | Accidental error | Dishonest or seriously irresponsible action |
-| Intention | No intention to mislead | Intention to mislead, or serious disregard for truth |
-| Example | Wrong image inserted by mistake | Same image reused as different experiments |
-| What should happen | Correction | Investigation and possible penalty |
+| Point              | Honest mistake                  | Misconduct                                           |
+| ------------------ | ------------------------------- | ---------------------------------------------------- |
+| Meaning            | Accidental error                | Dishonest or seriously irresponsible action          |
+| Intention          | No intention to mislead         | Intention to mislead, or serious disregard for truth |
+| Example            | Wrong image inserted by mistake | Same image reused as different experiments           |
+| What should happen | Correction                      | Investigation and possible penalty                   |
 
 ## What happens if research fraud is found?
 
@@ -97,9 +97,9 @@ Possible consequences include:
 - patients being affected if medical research is false
 - public money and research funding being wasted
 - wrong products, medicines, or methods being developed
-- trust in science decreasing
+- loss of public trust in science
 - papers being corrected or retracted
-- researchers facing investigation, job loss, funding loss, or legal consequences in serious cases
+- researchers facing investigations, job loss, funding loss, or legal consequences in serious cases
 
 In simple words, research fraud does not only affect one paper. It can damage scientific progress, public trust, and sometimes human lives.
 

@@ -4,7 +4,7 @@
 
 Most scientific research is done by **researchers working in groups, inside universities, hospitals, research institutes, or companies**.
 
-A single research paper usually has multiple authors because research is rarely a one-person activity.
+Many research papers have multiple authors because different people may help with different parts of the work, such as planning, experiments, data analysis, writing, or reviewing. However, some research papers can also have only one author.
 
 ## The people
 
